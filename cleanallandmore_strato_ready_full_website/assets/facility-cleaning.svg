@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Hausmeisterservice und Gebäudereinigung">
+<defs>
+<linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f4eee3"/><stop offset="1" stop-color="#b7c7b3"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-opacity=".18"/></filter>
+</defs>
+<rect width="900" height="620" fill="url(#g)"/>
+
+<rect x="60" y="80" width="780" height="420" fill="#efe5d8"/>
+<rect x="105" y="120" width="170" height="320" fill="#e0c9b8"/><rect x="315" y="120" width="170" height="320" fill="#e0c9b8"/><rect x="525" y="120" width="270" height="320" fill="#e0c9b8"/>
+<g fill="#f9fbff"><rect x="130" y="150" width="95" height="88"/><rect x="340" y="150" width="95" height="88"/><rect x="565" y="150" width="170" height="88"/><rect x="130" y="275" width="95" height="88"/><rect x="340" y="275" width="95" height="88"/></g>
+<rect x="405" y="330" width="120" height="170" fill="#3b443b"/><rect y="500" width="900" height="120" fill="#d8d4ca"/>
+<circle cx="170" cy="515" r="52" fill="#689a68"/><circle cx="760" cy="515" r="60" fill="#6b9a65"/>
+<path d="M610 322 q56-55 114 0 v150 h-114z" fill="#2f614d"/><circle cx="666" cy="270" r="38" fill="#e8c6a5"/>
+<rect x="625" y="430" width="180" height="12" rx="6" transform="rotate(-20 625 430)" fill="#dae5de"/><circle cx="792" cy="393" r="18" fill="#d5e6d5"/>
+
+</svg>
